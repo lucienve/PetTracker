@@ -1,3 +1,6 @@
+### 12.1.11
+* __Retail__: Updated for Echoes of the Worldcore.
+
 ### 12.1.10
 * Added workaround to visual bug in which rival 3D models could appear "cropped" in some situations.
 * Removed Leaping Leporid (not obtainable through normal collection).
